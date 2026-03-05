@@ -33,8 +33,8 @@ pip install checklist
 the preferred way to download all files at once:
 
 ```
-gsutil -m cp -r "gs://xtreme_translations/MultiCheckList/lang_suites" .
-gsutil -m cp -r "gs://xtreme_translations/MultiCheckList/lang_predictions" .
+gcloud storage cp --recursive "gs://xtreme_translations/MultiCheckList/lang_suites" .
+gcloud storage cp --recursive "gs://xtreme_translations/MultiCheckList/lang_predictions" .
 ```
 
 ## Overview
